@@ -1,0 +1,2 @@
+# STM32F091RC-Nucleo-SteamGenerator-Pressure-Water-HMI
+FreeRTOS (CMSIS-RTOS v2) industrial steam generator controller on STM32F091RC Nucleo (MB1136-C05). Features 4-20 mA (100-400 kPa) pressure telemetry via 150-ohm shunt on ADC_IN0 (PA0), water tank &amp; boiler level interlocks, heater/pump hysteresis automation, timed fault protection (5s/20s/120s auto-restart), and Cyrillic I2C LCD1602/2004 HMI.
