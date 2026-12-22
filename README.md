@@ -29,7 +29,6 @@
 
 ### Interactive Mermaid Diagram (Top-Down)
 
-*(A standalone vector version is also provided in `docs/architecture.svg`.)*
 
 ```mermaid
 flowchart TD
