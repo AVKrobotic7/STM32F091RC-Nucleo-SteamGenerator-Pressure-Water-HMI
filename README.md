@@ -15,7 +15,7 @@
 
 | P&ID (Pipes & Instruments Diagram) | Steam Generator Control Schematic | STM32F091RC Nucleo Board (`MB1136-C05`) |
 | :---: | :---: | :---: |
-| ![P&ID Diagram](docs/PID.jpg) | ![Control Schematic](docs/NucleoF091_shem.jpg) | ![Nucleo Board](docs/board.jpg) |
+| ![P&ID Diagram](docs/PID.jpg) | ![Control Schematic](docs/NucleoF091_shem1.jpg) | ![Nucleo Board](docs/board.jpg) |
 
 ### Live Character LCD Operation (Cyrillic CGRAM + Scrolling Alarm)
 
